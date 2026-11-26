@@ -1,0 +1,36 @@
+{
+  "name": "com.andreleandrodev.mihordecrowd",
+  "displayName": "MiHordeCrowd",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "unityRelease": "0f1",
+  "description": "Crowd behaviour for large numbers of NavMeshAgents. Replaces the built in local avoidance with a reactive separation pass running as a Burst job, so a dense crowd compresses and relaxes instead of snapping. Adds the parts a horde needs beyond push apart: agents that settle once they cannot advance and stop grinding against each other, repathing paced by distance to goal so the ranks about to reach the player update far more often than the ones crossing the map, and an optional detour steer that sends stuck agents around a jam rather than queueing behind it.",
+  "author": {
+    "name": "Andre Leandro",
+    "url": "https://github.com/innocentmiau",
+    "email": "andreleandro.dev@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/innocentmiau/MiHordeCrowd.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "navmesh",
+    "avoidance",
+    "separation",
+    "crowd",
+    "horde",
+    "pathfinding",
+    "burst",
+    "jobs",
+    "performance"
+  ],
+  "dependencies": {
+    "com.unity.burst": "1.8.30",
+    "com.unity.collections": "2.6.8",
+    "com.unity.mathematics": "1.3.3"
+  },
+  "documentationUrl": "https://github.com/innocentmiau/MiHordeCrowd#readme",
+  "licensesUrl": "https://github.com/innocentmiau/MiHordeCrowd/blob/main/LICENSE.md"
+}
